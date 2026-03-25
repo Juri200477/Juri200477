@@ -1,16 +1,74 @@
-## Hi there 👋
+👋 Hi, I’m Jori Al-Salmi
 
-<!--
-**Juri200477/Juri200477** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student at Taif University
+📍 Jeddah, Saudi Arabia
 
-Here are some ideas to get you started:
+I’m a Computer Engineering student passionate about building real-world solutions through UI/UX design, embedded systems, and data analysis. I enjoy turning ideas into practical projects and continuously developing my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⸻
+
+🚀 About Me
+ • 🎯 Currently seeking a cooperative training opportunity
+ • ⚡ Strong blend of technical and creative problem-solving
+ • 👩‍💻 Experience in team leadership and project development
+ • 📊 Strong interest in data visualization and analytics
+
+⸻
+
+🛠️ Skills
+
+Programming:
+C++, Python
+
+Data & Analysis:
+Power BI, Excel
+
+Tools & Technologies:
+MATLAB, Arduino, Git
+
+Design:
+Figma, Canva
+
+Other:
+Technical Reporting, Presentation Skills, Team Leadership
+
+⸻
+
+📂 Projects
+
+🔌 Clap Switch Circuit
+ • Developed a sound-activated switching system using electronic components
+ • Enhanced responsiveness through iterative testing
+
+🚦 Traffic Light System (555 Timer IC)
+ • Designed a traffic light controller using 555 Timer IC
+ • Simulated and validated timing accuracy
+
+📡 TV Transmitter Simulation
+ • Built a simulation model using MATLAB/Simulink
+ • Analyzed signal modulation and transmission performance
+
+⸻
+
+📜 Certifications
+ • Microsoft Power BI (Alison)
+ • Introduction to Cybersecurity (Cisco)
+ • Digital Forensics Workshop
+ • Artificial Intelligence Fundamentals (IBM)
+ • AI & Data Analysis in the Labor Market
+
+⸻
+
+🌍 Languages
+ • Arabic: Native
+ • English: Proficient
+
+⸻
+
+📫 Contact
+ • 📧 jorialsalmi2004@gmail.com
+ • 🔗 https://linkedin.com/in/jori-alsalmi
+
+⸻
+
+✨ Always learning. Always building.
